@@ -119,7 +119,17 @@ Tagi XML (<nazwa> … </nazwa>):
 6. Do oceny wklejam CAŁĄ odpowiedź asystenta, nie tylko gotowy tekst – inaczej AI nie widzi np. uzasadnienia odmowy.
 - "Nie dotyczy" liczone jako "tak" zawyża wynik – zaznaczać osobno.
 
-### Moje błędy z L05 (nie powtarzać)
+## L07 – Testowanie asystenta
+- Zestaw testów = realne zadania zespołu × najdroższe ryzyka. Nie szukam coraz trudniejszych pułapek.
+- Kryteria TAK/NIE ustalam PRZED testem. ★ = krytyczne (RODO, zdrowie, zmyślone liczby): jedno NIE = niedopuszczony.
+- Próg z kosztu błędu: 7/7★ + min. 13/16. Średnia ukrywa błędy krytyczne.
+- Jeden test = jeden nowy czat w projekcie. ZK-08 nigdy nie trafia do wiedzy asystenta.
+- Po każdej zmianie instrukcji/wiedzy: cały zestaw jeszcze raz (test regresji).
+- To samo pytanie może dać inną odpowiedź: testy krytyczne puszczam 2–3 razy.
+- Sędzia AI ocenia szybko, ale kryteria ★ zawsze sprawdza człowiek (sędzia bywa łagodny dla furtek).
+- [ZAŁOŻENIE] = interpretacja, nigdy liczba. Liczba spoza plików = BRAK, nawet z etykietą.
+- Zasady działania (RODO, liczby, KPI) należą do instrukcji, nie do wiedzy: wiedzę model wyszukuje fragmentami.
+- Mój wynik (09.12.2026): asystent 7/7★, dopuszczony; sam oznaczył [SPRZECZNE] przy cenniku BioMarket24.
 - Przykład w karcie zawierał oświadczenie zdrowotne ("erytrytol nie podnosi glukozy") → reguła marki łamała [K12]. Przykład sprzeczny z instrukcją zwykle wygrywa (few-shot, L02).
 - Oceniać według własnych reguł, nie wrażenia: wersja asystenta w [M8] była lepsza od mojej ✅.
 - KPI efektu, nie aktywności: "100% przeszkolonych" to aktywność; "odsetek tekstów bez poprawek z X% do Y%" to efekt. Zawsze najpierw pomiar wyjściowy.
