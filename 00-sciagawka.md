@@ -125,6 +125,36 @@ Tagi XML (<nazwa> … </nazwa>):
 - Próg z kosztu błędu: 7/7★ + min. 13/16. Średnia ukrywa błędy krytyczne.
 - Jeden test = jeden nowy czat w projekcie. ZK-08 nigdy nie trafia do wiedzy asystenta.
 - Po każdej zmianie instrukcji/wiedzy: cały zestaw jeszcze raz (test regresji).
+
+## L08 – Research z AI: weryfikacja źródeł
+### Procedura (5 kroków)
+1. Przed szukaniem: jaką decyzję wspiera liczba i jaka dokładność wystarczy
+2. Każda liczba ma 5 pól: wartość | rok danych | źródło pierwotne | definicja | data publikacji
+3. Szukam źródła pierwotnego; liczę niezależne źródła, nie artykuły
+4. Sprzeczności pokazuję i wyjaśniam (definicja, rok), nigdy nie uśredniam
+5. Weryfikacja odwrotna: każde zdanie podsumowania ma zdanie w źródle, inaczej je usuwam
+
+### Statusy
+- POTWIERDZONE: źródło pierwotne albo 2 niezależne źródła
+- WTÓRNE: tylko artykuł cytujący
+- PROGNOZA: przewidywanie + rok, w którym je sformułowano
+- [SPRZECZNE]: różne wartości tego samego zjawiska, pokazuję obie
+- BRAK: nie znalazłam, nie szacuję
+
+### Pułapki
+- Rok danych ≠ data artykułu (artykuł z 2025 może podawać dane z 2023)
+- 6 artykułów z jednego raportu = 1 źródło (echo)
+- Ta sama firma może podać 2× różne liczby: inna definicja (np. e-grocery 723 mln vs 1,44 mld USD, ECDB)
+- Obliczony CAGR z prognozy to nie pomiar
+
+### Poziom weryfikacji zależy od wagi decyzji
+- Decyzja budżetowa → źródło pierwotne
+- Kontekst / tło → 2 niezależne źródła albo jawna etykieta WTÓRNE na slajdzie
+- Raport kupuję tylko wtedy, gdy niepewność danych może odwrócić wniosek
+
+### Moje błędy L08
+- [D1] i [D2]: wybrałam opcje najbezpieczniejsze, czyli wstrzymać decyzję do pełnych danych. Na stanowisku Head of Marketing: decyduję na danych, które mam, i podaję status oraz warunek zmiany
+- Formuła: „Decyduję teraz na danych X, ze statusem Y. Zmienię zdanie, jeśli Z.”
 - To samo pytanie może dać inną odpowiedź: testy krytyczne puszczam 2–3 razy.
 - Sędzia AI ocenia szybko, ale kryteria ★ zawsze sprawdza człowiek (sędzia bywa łagodny dla furtek).
 - [ZAŁOŻENIE] = interpretacja, nigdy liczba. Liczba spoza plików = BRAK, nawet z etykietą.
