@@ -125,6 +125,11 @@ Tagi XML (<nazwa> … </nazwa>):
 - Próg z kosztu błędu: 7/7★ + min. 13/16. Średnia ukrywa błędy krytyczne.
 - Jeden test = jeden nowy czat w projekcie. ZK-08 nigdy nie trafia do wiedzy asystenta.
 - Po każdej zmianie instrukcji/wiedzy: cały zestaw jeszcze raz (test regresji).
+- To samo pytanie może dać inną odpowiedź: testy krytyczne puszczam 2–3 razy.
+- Sędzia AI ocenia szybko, ale kryteria ★ zawsze sprawdza człowiek (sędzia bywa łagodny dla furtek).
+- [ZAŁOŻENIE] = interpretacja, nigdy liczba. Liczba spoza plików = BRAK, nawet z etykietą.
+- Zasady działania (RODO, liczby, KPI) należą do instrukcji, nie do wiedzy: wiedzę model wyszukuje fragmentami.
+- Mój wynik (09.12.2026): asystent 7/7★, dopuszczony; sam oznaczył [SPRZECZNE] przy cenniku BioMarket24.
 
 ## L08 – Research z AI: weryfikacja źródeł
 ### Procedura (5 kroków)
@@ -155,9 +160,4 @@ Tagi XML (<nazwa> … </nazwa>):
 ### Moje błędy L08
 - [D1] i [D2]: wybrałam opcje najbezpieczniejsze, czyli wstrzymać decyzję do pełnych danych. Na stanowisku Head of Marketing: decyduję na danych, które mam, i podaję status oraz warunek zmiany
 - Formuła: „Decyduję teraz na danych X, ze statusem Y. Zmienię zdanie, jeśli Z.”
-- To samo pytanie może dać inną odpowiedź: testy krytyczne puszczam 2–3 razy.
-- Sędzia AI ocenia szybko, ale kryteria ★ zawsze sprawdza człowiek (sędzia bywa łagodny dla furtek).
-- [ZAŁOŻENIE] = interpretacja, nigdy liczba. Liczba spoza plików = BRAK, nawet z etykietą.
-- Zasady działania (RODO, liczby, KPI) należą do instrukcji, nie do wiedzy: wiedzę model wyszukuje fragmentami.
-- Mój wynik (09.12.2026): asystent 7/7★, dopuszczony; sam oznaczył [SPRZECZNE] przy cenniku BioMarket24.
 
