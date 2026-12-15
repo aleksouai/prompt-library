@@ -130,7 +130,4 @@ Tagi XML (<nazwa> … </nazwa>):
 - [ZAŁOŻENIE] = interpretacja, nigdy liczba. Liczba spoza plików = BRAK, nawet z etykietą.
 - Zasady działania (RODO, liczby, KPI) należą do instrukcji, nie do wiedzy: wiedzę model wyszukuje fragmentami.
 - Mój wynik (09.12.2026): asystent 7/7★, dopuszczony; sam oznaczył [SPRZECZNE] przy cenniku BioMarket24.
-- Przykład w karcie zawierał oświadczenie zdrowotne ("erytrytol nie podnosi glukozy") → reguła marki łamała [K12]. Przykład sprzeczny z instrukcją zwykle wygrywa (few-shot, L02).
-- Oceniać według własnych reguł, nie wrażenia: wersja asystenta w [M8] była lepsza od mojej ✅.
-- KPI efektu, nie aktywności: "100% przeszkolonych" to aktywność; "odsetek tekstów bez poprawek z X% do Y%" to efekt. Zawsze najpierw pomiar wyjściowy.
-- Odpowiadam własnymi słowami, nie wklejam tekstu asystenta.
+
