@@ -161,3 +161,21 @@ Tagi XML (<nazwa> … </nazwa>):
 - [D1] i [D2]: wybrałam opcje najbezpieczniejsze, czyli wstrzymać decyzję do pełnych danych. Na stanowisku Head of Marketing: decyduję na danych, które mam, i podaję status oraz warunek zmiany
 - Formuła: „Decyduję teraz na danych X, ze statusem Y. Zmienię zdanie, jeśli Z.”
 
+## L09 – Klasyfikator opinii klientów
+### Elementy promptu
+1. Zamknięty słownik tematów z definicjami + "Inne" (ponad 10% w Inne = popraw słownik)
+2. Granice kategorii zapisane wprost (np. brak w paczce = Kompletność, nie Dostawa)
+3. Sentyment z treści, nie z gwiazdek; sprawdź sarkazm
+4. Mieszana opinia: temat główny = część negatywna
+5. Flagi: ZDROWIE, DANE (RODO), ODEJŚCIE, GRANICZNA
+6. Wynik: "X z N", bez procentów przy N < 100
+
+### Kontrola
+- Człowiek: losowe 10% + wszystkie flagi; zgodność >= 90% = ok
+- GRANICZNA to nie błąd, tylko sygnał do decyzji człowieka
+
+### Pułapka biznesowa
+- Liczba skarg ≠ waga problemu. Kto odszedł, często nie pisze
+- Opinie mówią, GDZIE szukać; dane twarde mówią, JAK DUŻY to problem
+
+- 
